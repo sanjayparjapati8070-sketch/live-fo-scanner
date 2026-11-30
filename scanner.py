@@ -110,7 +110,7 @@ class NSEFnOScreener:
                 is_top_performer = abs(prev_day_return) >= 2.5
 
                 # --- सभी फ़िल्टर्स को कंबाइन करना ---
-                 if (
+                if (
                     is_above_200_sma
                     and is_breakout
                     and has_high_delivery_volume
