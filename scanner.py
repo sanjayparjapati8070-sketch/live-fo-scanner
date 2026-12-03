@@ -125,8 +125,8 @@ class NSEFnOScreener:
                             "Prev Day Return %": round(prev_day_return, 2),
                             "200 SMA": round(sma_200, 2),
                             "Breakout Type": "Bullish" if current_price > prev_day["High"] else "Bearish",
-                            
                             else "Bearish",
+                            
                             "Status": "MATCHED",
                         }
                     )
