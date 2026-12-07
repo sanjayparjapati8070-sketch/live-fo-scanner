@@ -131,7 +131,7 @@ class NSEFnOScreener:
                     )
 
             except Exception as e:
-                print(f"Error processing {raw_symbol}: {str(e)}")
+                print(f"Error processing {raw_symbol}: {str(e)}"
                 continue
 
         return pd.DataFrame(screened_stocks)
