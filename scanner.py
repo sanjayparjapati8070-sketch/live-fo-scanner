@@ -27,7 +27,7 @@ class NSEFnOScreener:
             "SBIN",
             "BHARTIARTL",
             "TITAN",
-            "TATAMOTORS",
+            "TMPV",
             "AXISBANK",
             "MARUTI",
             "KOTAKBANK",
